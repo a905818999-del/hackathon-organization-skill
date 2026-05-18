@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hackathon Organization"
+  short_description: "Plan AI hackathons with organizer checklists."
+  default_prompt: "Use $hackathon-organization-skill to plan an internal AI hackathon for a non-technical team."
