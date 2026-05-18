@@ -1,10 +1,10 @@
-# Vibecoding Skill
+# Hackathon Organization Skill
 
-Skills and planning assets for organizing company vibecoding activities across OpenClaw and Codex.
+Skills and planning assets for organizing company hackathon activities across OpenClaw and Codex.
 
 ## Goal
 
-This repository will hold reusable skill instructions, activity planning templates, and coordination notes for running practical vibecoding sessions.
+This repository will hold reusable skill instructions, activity planning templates, and coordination notes for running practical internal hackathons.
 
 ## Status
 
