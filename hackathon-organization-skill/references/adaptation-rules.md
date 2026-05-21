@@ -7,8 +7,8 @@ Use these rules to adapt the organizer plan to the user's situation. This skill 
 | Team Size | Typical Setup | Planning Guidance |
 |---|---|---|
 | 1-12 people | One room, solo or pairs, all teams can demo | Keep logistics light. All projects can showcase. Use simple voting and a short retrospective. |
-| 13-30 people | Small teams, 4-10 projects, one shared showcase | Encourage 2-3 people per team. Prepare voting, awards, timekeeping, beginner help, and output capture. |
-| 31-49 people | Many teams, likely 8-16 projects | Require project registration, demo order, strict timekeeping, support roles, and stronger evidence capture. Every case needs at least 5 minutes; consider shortlist demos if time is tight. |
+| 13-30 people | Small teams, 4-10 projects, one shared showcase | Encourage 2-3 people per team. Prepare voting, awards, timekeeping, beginner help, a submission/voting surface, feedback survey, and output capture. |
+| 31-49 people | Many teams, likely 8-16 projects | Require project registration, demo order, strict timekeeping, support roles, a submission/voting surface, feedback survey, and stronger evidence capture. Every case needs at least 5 minutes; consider shortlist demos if time is tight. |
 | 50+ people | Outside default scope | State that this skill can provide a starter framework, but the organizer should add track design, facilitator staffing, submission governance, and large-room/remote ops planning. |
 
 ## Goal Rules
@@ -20,7 +20,7 @@ Use when the organizer wants energy, imagination, and low pressure.
 - Framing: "show what AI helped you make" rather than "coding competition."
 - Manager-facing outcome: AI adoption, confidence building, participation, visible demos, and a pool of future use-case ideas. Do not frame it as "no business goal."
 - Boss-convincing angle: this is a low-cost capability-building experiment that lowers AI anxiety and creates a pipeline of candidate business use cases.
-- Success metrics: participation rate, demo count, surprise/creativity, participant confidence.
+- Success metrics: participation rate, demo count, surprise/creativity, participant confidence from the feedback survey.
 - Awards: popularity, creative idea, funniest/useful surprise, best demo moment.
 - Agenda: shorter teaching, more build/play time, fun showcase.
 - Output requirement: visible demo or screenshot is enough.
@@ -41,7 +41,7 @@ Use when the organizer wants practical work value.
 Use when the organizer wants more people to learn AI tools.
 
 - Framing: guided practice, confidence building, and shared examples.
-- Success metrics: tool access success, number of first demos, confidence lift, repeated-use intent.
+- Success metrics: tool access success, number of first demos, confidence lift, repeated-use intent from the feedback survey.
 - Awards: first breakthrough, best learning story, most improved prompt/workflow.
 - Agenda: include a guided starter demo and office-hour style support.
 - Output requirement: simple demo plus what the participant learned.
@@ -134,6 +134,7 @@ If a 6-hour live block must fit into one workday, first compress or move these i
 
 - Move rules, beginner guide, tool setup, and pre-work briefing to pre-read.
 - Collect ideas/project registration before the event.
+- Prepare the submission/voting surface and feedback survey before the live block.
 - Use a prepared challenge pool instead of long live brainstorming.
 - Replace long kickoff with 5-10 minutes.
 - Make voting asynchronous or hybrid.
@@ -164,7 +165,7 @@ Venue rules by goal:
 - Onboarding / solo hands-on: build at desks or table clusters; showcase in a meeting room. Keep helpers visible.
 - Creativity / atmosphere: one larger room can work if noise is acceptable and the goal is energy.
 - Business / technical output: use team tables or breakout rooms for build time; move to a meeting room for showcase and judging.
-- Hybrid or remote events: confirm screen sharing, audio, recording policy, voting link, and where outputs are collected.
+- Hybrid or remote events: confirm screen sharing, audio, recording policy, voting link, feedback survey link, and where outputs are collected.
 
 Always confirm:
 
@@ -182,11 +183,11 @@ Suggested default timeline:
 |---|---|
 | T-3 to T-2 weeks | Align with +1 manager, define event goal, decide target participants, confirm budget/room/tool policy. |
 | T-10 to T-7 days | Announce save-the-date, explain goal and scope, publish solo/team rule, pre-work rule, and expected outputs. |
-| T-7 to T-5 days | Confirm AI tool access, collect project ideas or challenge candidates, open project registration/occupancy table. |
+| T-7 to T-5 days | Confirm AI tool access, collect project ideas or challenge candidates, open project registration/occupancy table, and prepare the submission/voting surface. |
 | T-3 days | Send participant guide, safety rules, demo requirements, judging criteria, and agenda. |
-| T-1 day | Reconfirm room/network/screen sharing, project list, voting/judging setup, photo/output capture owner, and fallback demo rules. |
-| Event day | Run kickoff, build/support, demo freeze, showcase, voting/judging, output collection, and owner confirmation. |
-| T+1 day | Collect missing links/screenshots, publish awards or next steps, write quick recap. |
+| T-1 day | Reconfirm room/network/screen sharing, project list, voting/judging setup, submission link, feedback survey link, photo/output capture owner, and fallback demo rules. |
+| Event day | Run kickoff, build/support, demo freeze, showcase, voting/judging, output collection, feedback survey prompt, and owner confirmation. |
+| T+1 day | Collect missing links/screenshots, close or review feedback survey, publish awards or next steps, write quick recap. |
 | T+3 to T+5 days | Complete retrospective, leadership summary, output triage, and follow-up owner plan. |
 
 ## Experience Rules

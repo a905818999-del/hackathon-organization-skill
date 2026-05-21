@@ -139,23 +139,24 @@ T-10 to T-7 days:
 - Announce save-the-date.
 - Publish solo/team rule, pre-work rule, expected outputs, and safety boundary.
 - Open interest/project registration if needed.
+- Decide whether submissions and voting will live in an existing internal page, a new tab on an existing AI sharing site, a shared sheet, or an approved form.
 
 T-7 to T-5 days:
 - Confirm AI tool access.
 - Collect project ideas or challenge prompts.
-- Prepare voting/judging setup and output collection sheet.
+- Prepare voting/judging setup, submission surface, output collection sheet, and feedback survey draft.
 
 T-3 days:
 - Send participant guide, agenda, demo requirements, judging criteria, and beginner/technical guidance.
 
 T-1 day:
-- Reconfirm room, network, screen sharing, project list, support roles, and fallback demo rules.
+- Reconfirm room, network, screen sharing, project list, support roles, submission/voting links, feedback survey link, and fallback demo rules.
 
 Event day:
-- Run kickoff, build/support, demo freeze, showcase, voting/judging, output collection, and owner confirmation.
+- Run kickoff, build/support, demo freeze, showcase, voting/judging, output collection, feedback survey prompt, and owner confirmation.
 
 T+1 day:
-- Collect missing outputs and publish awards or next steps.
+- Collect missing outputs, close or review feedback survey, and publish awards or next steps.
 
 T+3 to T+5 days:
 - Finish retrospective, leadership summary, output triage, and follow-up owner plan.
@@ -202,6 +203,8 @@ Recommended starter awards when the organizer is unsure:
 
 ```text
 Voting tool/mechanism:
+Submission/voting surface:
+Surface URL or location:
 Who can vote:
 When voting opens:
 When voting closes:
@@ -211,6 +214,31 @@ Tie-break rule:
 Result owner:
 Announcement timing:
 Archive location:
+```
+
+## Submission And Voting Surface Template
+
+Use when the organizer needs a lightweight place to collect projects, showcase materials, and votes. Prefer reusing an existing internal site or adding a new event tab if one already exists. A shared sheet or approved form is enough for small events. Do not make this a full event-website build.
+
+```text
+Surface type: existing internal page / new tab on existing AI sharing site / shared sheet / approved form / other
+Owner:
+URL or access path:
+Who can edit:
+Who can view:
+Submission deadline:
+Fields to collect:
+- Project/team name
+- Owner(s)
+- One-sentence description
+- Screenshot, demo link, file, or video
+- Approved AI tool/agent used
+- Data safety note
+- Reuse potential or next step
+Voting fields/categories:
+Voting open/close time:
+Fallback if the page/form fails:
+Archive/export owner:
 ```
 
 ## Project Registration / Occupancy Table
@@ -371,9 +399,32 @@ What surprised us:
 What caused avoidable friction:
 What participants produced:
 Which outputs may be reused:
+Feedback survey signals:
 Which guidance should be improved:
 Timing notes:
 Tool/permission notes:
 Safety/compliance notes:
 Next iteration:
+```
+
+## Feedback Survey Template
+
+Use near the end of the event or immediately after it. Keep it short enough that participants will actually complete it.
+
+```text
+Survey tool/link:
+When to send or show it:
+Anonymous or named:
+Who reviews responses:
+
+Suggested questions:
+1. Did this event help you get started with approved AI tools? (1-5)
+2. How confident are you that you can use AI again in your work? (1-5)
+3. What did you build or try?
+4. What blocked or slowed you down?
+5. Was the build time enough?
+6. Were the guidance, helpers, and examples enough?
+7. Which output or workflow should the team continue exploring?
+8. What should we change next time?
+9. Would you join or recommend a follow-up session?
 ```
