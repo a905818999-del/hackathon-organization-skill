@@ -19,7 +19,7 @@ Use this structure after intake. Keep the output practical and scannable.
 12. Awards And Voting
 13. Participant Guidance
 14. Safety Rules
-15. Evidence Capture And Retrospective
+15. Evidence Capture, Feedback Survey, And Retrospective
 16. Leadership Reporting / Summary Template (if needed)
 17. Immediate Next Steps
 ```
@@ -32,7 +32,7 @@ Start with a compact orientation before the intake or final plan:
 This skill helps organize internal AI hackathons / vibe-coding days for teams under 50 people.
 It is best for organizers who need a complete operating plan, not just inspiration.
 It focuses on goal alignment, agenda design, tool permissions, participant guidance, showcase flow, awards/voting, safety, and retrospective capture.
-It does not build event websites, registration systems, voting code, participant projects, or perform approvals.
+It does not build event websites, registration systems, voting code, participant projects, or perform approvals. It can recommend lightweight submission/voting surfaces such as an existing internal page, a new tab on an existing AI sharing site, a shared sheet, or an approved form.
 ```
 
 Adapt wording to the user's language and scenario.
@@ -104,6 +104,8 @@ Include these when relevant:
 - If pre-work policy is unclear: ask whether the organizer wants no pre-build, idea prep only, or pre-build allowed.
 - If award timing is unclear: present live, after-review, and hybrid options.
 - If live awards are selected: reserve time for voting/counting/announcement and align with leadership on what live awards mean.
+- If no submission/voting surface exists: recommend reusing an existing internal page, adding a tab to an existing AI sharing site, or using an approved sheet/form; do not propose building a full event website as part of this skill.
+- If participant feedback matters: include a short end-of-event survey and say who reviews the results.
 - If solo/team format is unclear: recommend based on the event goal and explain judging fairness.
 - If the live block creates overtime: call it out and offer work-hours, split-day, or compressed-scope alternatives.
 - If venue is unclear: separate build-space and showcase-room requirements.
@@ -133,11 +135,11 @@ Include this when the user wants a complete organizer plan:
 ```text
 T-3 to T-2 weeks: align goal, manager expectation, budget, room, tool policy.
 T-10 to T-7 days: announce save-the-date, solo/team rule, pre-work rule, expected outputs.
-T-7 to T-5 days: confirm tool access, collect ideas/challenges, open project registration.
+T-7 to T-5 days: confirm tool access, collect ideas/challenges, open project registration, prepare submission/voting surface.
 T-3 days: send participant guide, safety rules, demo requirements, judging criteria, agenda.
-T-1 day: confirm logistics, project list, voting/judging, evidence capture, fallback demo rules.
-Event day: kickoff, build/support, demo freeze, showcase, voting/judging, output collection.
-T+1 day: collect missing outputs, publish awards or next steps, write quick recap.
+T-1 day: confirm logistics, project list, voting/judging, submission links, feedback survey, evidence capture, fallback demo rules.
+Event day: kickoff, build/support, demo freeze, showcase, voting/judging, output collection, feedback survey prompt.
+T+1 day: collect missing outputs, close/review feedback survey, publish awards or next steps, write quick recap.
 T+3 to T+5 days: complete retrospective, leadership summary, output triage, owner plan.
 ```
 
@@ -148,5 +150,5 @@ End with 3-5 immediate next steps:
 1. Align goal, success criteria, time cost, budget, and +2-brief decision with +1 manager.
 2. Confirm participant/project count and time window.
 3. Confirm AI tool permissions and demo environment.
-4. Decide awards/voting and evidence capture owner.
+4. Decide awards/voting, submission surface, feedback survey, and evidence capture owner.
 5. Send participant guidance and collect project occupancy if needed.

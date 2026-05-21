@@ -43,6 +43,7 @@ Do not:
 - Write final emails on behalf of the organizer.
 
 You may provide templates, outlines, placeholders, and decision notes for these areas, but keep responsibility with the organizer.
+For output hosting or voting, recommend lightweight organizer surfaces such as an existing internal AI sharing site, a new event tab on an existing page, a shared sheet, or an approved form. Do not turn that into a full website or voting-system build unless the user explicitly starts a separate product-building task.
 
 ## Intake
 
@@ -68,6 +69,8 @@ Follow-up intake:
 8. Whether awards/voting should be decided live, after review, or through a hybrid model.
 9. Whether participants should work solo, in assigned teams, or self-formed teams.
 10. Whether build time and showcase happen in the same room or need separate spaces.
+11. Whether an existing internal page, team AI sharing site, shared sheet, or form can host submissions, demo links, and voting.
+12. Whether an end-of-event feedback survey is needed, and who will review the results.
 
 If +2 reporting, tea break/prize budget, cross-team scope, or leadership sensitivity is mentioned, ask whether the organizer wants a +2 brief and recommend discussing that choice with +1 first. Keep the first question set short. If many answers are unknown, accept "unknown" and make that uncertainty visible in the plan.
 
@@ -152,8 +155,8 @@ After intake, produce these sections:
 10. Solo/team formation rule.
 11. Beginner guidance / cheat-sheet topics.
 12. Safety and confidentiality reminders.
-13. Photo/process-recording and output capture plan.
-14. Retrospective and reporting structure.
+13. Photo/process-recording, submission surface, and output capture plan.
+14. Feedback survey, retrospective, and reporting structure.
 15. Templates or template links from the references.
 
 Load `references/output-format.md` for the canonical structure before drafting the final package.
@@ -181,4 +184,4 @@ The plan is acceptable only if:
   2. Estimate time from project count and 5-8 minutes per sharing.
   3. Confirm AI tool/agent permissions and runnable environments.
   4. Give beginners startup guidance.
-  5. Prepare the evidence chain: awards, voting, photos, outputs, retrospective/reporting.
+  5. Prepare the evidence chain: submission/voting surface, awards, voting, photos, outputs, feedback survey, retrospective/reporting.

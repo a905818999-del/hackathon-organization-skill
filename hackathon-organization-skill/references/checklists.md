@@ -45,6 +45,8 @@ Use these checklists to build the organizer plan. Select the relevant items; do 
 - Confirm screen sharing, projector, power, network, seating, whiteboard, and sign-in if needed.
 - Prepare food/drinks, tea break, prizes, or budget request if company policy allows; clarify who approves it.
 - Prepare a lightweight project registration / idea occupancy table if the organizer needs visibility into what people will build.
+- Decide the submission/voting surface: preferably reuse an existing internal AI sharing page, add a new event tab, or use an approved sheet/form instead of building a new website.
+- Confirm the surface can collect project title, owner, screenshot/demo link, short description, AI tool used, safety note, and voting fields if needed.
 - Prepare photo/process-recording roles and consent rules if required locally.
 
 ### AI Tooling and Permissions
@@ -72,6 +74,7 @@ Use these checklists to build the organizer plan. Select the relevant items; do 
 - Prepare judging criteria in plain language.
 - Assign someone to take photos/screenshots and record key moments.
 - Prepare a place to collect outputs: links, screenshots, demo videos, files, one-paragraph summaries, and reusable learnings.
+- Prepare an end-of-event feedback survey if the organizer wants to measure confidence lift, blockers, time adequacy, support quality, and follow-up interest.
 
 ## Event-Day Runbook
 
@@ -82,6 +85,7 @@ Use these checklists to build the organizer plan. Select the relevant items; do 
 - State data safety rules.
 - State time blocks and showcase expectations.
 - Share beginner guidance and where to ask for help.
+- Share where projects should be submitted and where voting/feedback links will appear.
 
 ### Build Time
 
@@ -96,12 +100,15 @@ Use these checklists to build the organizer plan. Select the relevant items; do 
 - Enforce timing.
 - Prefer live demo or recorded demo over slides.
 - Ask each team to answer: what problem, what was made, what AI helped with, what could be reused.
+- Keep the submission/voting surface open on screen or linked in chat/QR so outputs are captured before people leave.
 - Run voting promptly after showcases.
 - Leave space for leadership comments if leaders attend.
 
 ## Post-Event Checklist
 
 - Collect final outputs and links.
+- Export or archive submissions/votes from the event page/tab, sheet, or form.
+- Send or close the feedback survey and review the response summary.
 - Save screenshots, photos, videos, and short descriptions.
 - Announce awards or next steps.
 - Write retrospective notes while memory is fresh.
